@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-ollama
+dotenv
+langgraph
+wikipedia
+python-dotenv
+duckduckgo-search
+dotenv
+faiss-cpu
+sentence_transformers
+transformers
+torch
